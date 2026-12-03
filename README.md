@@ -31,7 +31,7 @@ Building scalable applications, exploring intelligent systems, and turning ideas
 
 <div align="center">
 
-  <a href="./updatedResume(1).pdf">
+  <a href="./updatedResume.pdf">
     <img
       src="https://img.shields.io/badge/✦%20EXPLORE%20MY%20RESUME-7B5CFF?style=for-the-badge&labelColor=161225"
       alt="Explore My Resume"
