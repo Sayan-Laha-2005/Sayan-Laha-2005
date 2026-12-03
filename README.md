@@ -28,6 +28,35 @@ Building scalable applications, exploring intelligent systems, and turning ideas
 
 <br/><br/>
 
+
+<div align="center">
+
+  <a href="./updatedResume(1).pdf">
+    <img
+      src="https://img.shields.io/badge/✦%20EXPLORE%20MY%20RESUME-7B5CFF?style=for-the-badge&labelColor=161225"
+      alt="Explore My Resume"
+      height="45"
+    />
+  </a>
+
+  <br/>
+
+  <p>
+    <samp>
+      SOFTWARE ENGINEERING • AI • FULL-STACK DEVELOPMENT
+    </samp>
+  </p>
+
+  <sub>
+    A snapshot of my journey, technical skills, experience and projects.
+  </sub>
+
+</div>
+
+
+
+<br/><br/>
+
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&pause=1000&color=7DF9FF&center=true&vCenter=true&width=800&height=50&lines=Full-Stack+MERN+Developer;Exploring+Agentic+AI+%26+LLM+Applications;Learning+System+Design+%26+Microservices;Building+%7C+Learning+%7C+Improving" alt="Typing SVG" />
 
 </div>
