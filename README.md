@@ -126,7 +126,26 @@ const sayan = {
 
 <div align="center">
 
-<table>
+<table>  
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 project-rydex</h3>
+      <strong>Full-Stack Application</strong>
+      <p>A project focused on full-stack development and building practical application features.</p>
+      <strong>Focus:</strong> TypeScript · Full Stack
+      <br/><br/>
+      <a href="https://github.com/Sayan-Laha-2005/project-rydex">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+  <h3>🛡️ Yubi AI Voice Safety</h3>
+  <strong>AI Voice Agent Safety & Invariant Verification</strong>
+  <p>A backend system that audits AI voice-agent transcripts, detects potential policy violations, calculates risk scores, and processes audit jobs asynchronously.</p>
+  <strong>Focus:</strong> TypeScript · Node.js · Express · MongoDB · Redis · BullMQ
+  <br/><br/>
+  <a href="https://github.com/Sayan-Laha-2005/yubi-ai-voice-safety">View Repository →</a>
+</td>
+  </tr>
+
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 CortexAI</h3>
@@ -143,24 +162,7 @@ const sayan = {
       <a href="https://github.com/Sayan-Laha-2005/Advanced-Backend">View Repository →</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 project-rydex</h3>
-      <strong>Full-Stack Application</strong>
-      <p>A project focused on full-stack development and building practical application features.</p>
-      <strong>Focus:</strong> TypeScript · Full Stack
-      <br/><br/>
-      <a href="https://github.com/Sayan-Laha-2005/project-rydex">View Repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 SkillBridge</h3>
-      <strong>Full-Stack Web Application</strong>
-      <p>A project developed around a practical web application workflow.</p>
-      <strong>Focus:</strong> Web Development
-      <br/><br/>
-      <a href="https://github.com/Sayan-Laha-2005/SkillBridge">View Repository →</a>
-    </td>
-  </tr>
+  
 </table>
 
 </div>
