@@ -152,6 +152,8 @@ const sayan = {
       <strong>Multi-Agent AI Platform</strong>
       <p>An AI-focused platform exploring LLM-powered applications, RAG, agent workflows and microservices.</p>
       <strong>Focus:</strong> AI Engineering · LangGraph · RAG
+      <br/><br/>
+  <a href="https://github.com/Sayan-Laha-2005/cortexAI">View Repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>⚙️ Advanced-Backend</h3>
