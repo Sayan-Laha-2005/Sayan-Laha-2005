@@ -1,6 +1,5 @@
 
 <div align="center">
-
 <img src="https://www.gitskins.com/api/readme-reference/hero?username=sayan-laha-2005&theme=neon&role=Full-Stack-AI%20Developer%20%7C%20System%20Design&location=Building%20Scalable%20Software&v=readme-reference-2" width="100%" alt="Profile Banner" />
 
 <br/>
