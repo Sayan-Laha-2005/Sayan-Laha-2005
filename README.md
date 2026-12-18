@@ -1,6 +1,7 @@
 
 <div align="center">
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=sayan-laha-2005&theme=neon&role=Full-Stack-AI%20Developer%20%7C%20System%20Design&location=Building%20Scalable%20Software&v=readme-reference-2" width="100%" alt="Profile Banner" />
+  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B5CFF,100:00FFA3&height=220&section=header&text=Sayan%20Laha&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20AI%20Developer%20%7C%20System%20Design&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Profile Banner" />
 
 <br/>
 
